@@ -8,7 +8,7 @@ call plug#begin('~/.vim/plugged')
 "Plug 'dense-analysis/ale'
 Plug 'rking/ag.vim'
 Plug 'preservim/nerdtree'
-Plug 'kien/ctrlp.vim'
+Plug 'ctrlpvim/ctrlp.vim'
 Plug 'junegunn/rainbow_parentheses.vim'
 Plug 'bling/vim-airline'
 Plug 'https://github.com/sjl/tslime.vim'
@@ -123,10 +123,8 @@ cmap w!! w !sudo tee > /dev/null %
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 " => Spell checking
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-setlocal nospell 
-setglobal nospell
-setlocal spell spelllang=en_us
-setglobal spell spelllang=en_us
+setglobal spelllang=en_us
+set spell
 let g:languagetool_jar='/usr/local/Cellar/languagetool/4.7/libexec/languagetool-commandline.jar' 
 
 
@@ -137,7 +135,7 @@ let g:languagetool_jar='/usr/local/Cellar/languagetool/4.7/libexec/languagetool-
 set mouse=a
 
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-" => Keyboard shotcuts
+" => Keyboard shortcuts
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 " let mapleader = "\ "
 let mapleader = ","
@@ -218,7 +216,7 @@ au FileType md      set ai et     spell tw=80
 " Neocomplete
 "source ~/.vimrc.neocomplete 
 
-" Merkdown Vim
+" Markdown Vim
 let g:vim_markdown_folding_disabled=1
 let g:vim_markdown_math=1
 let g:vim_markdown_frontmatter=1
@@ -235,7 +233,7 @@ set undoreload=10000        " number of lines to save for undo
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 " => Coc.vim
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-ve more space for displaying messages.
+" Give more space for displaying messages.
 set cmdheight=2
 
 " Having longer updatetime (default is 4000 ms = 4 s) leads to noticeable
