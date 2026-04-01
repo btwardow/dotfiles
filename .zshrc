@@ -13,7 +13,6 @@ ZSH_THEME="dpoggi"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 alias t="tmuxifier "
 alias intellij="open -a 'IntelliJ IDEA CE' "
-alias ctags_scala="ctags -R . --exclude=target --exclude=vendor"
 #alias vim='vim --servername VIM'
 alias vim='vim --startuptime ~/.vim/vim_startuptime.log'
 alias vim-vanilla='vim -u NONE -N'
@@ -55,7 +54,7 @@ export UPDATE_ZSH_DAYS=13
 # Which plugins would you like to load? (plugins can be found in ~/.oh-my-zsh/plugins/*)
 # Custom plugins may be added to ~/.oh-my-zsh/custom/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
-plugins=(git macos brew sbt scala gradle jira jsontools mvn node npm tmux docker sublime)
+plugins=(git macos brew jira jsontools node npm tmux docker sublime)
 
 source $ZSH/oh-my-zsh.sh
 
@@ -89,7 +88,6 @@ bindkey '^R' history-incremental-search-backward
 
 export LC_ALL=en_US.UTF-8
 
-export JAVA_HOME=$(/usr/libexec/java_home)
 
 # >>> conda initialize >>>
 # !! Contents within this block are managed by 'conda init' !!

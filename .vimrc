@@ -146,22 +146,6 @@ nmap <F8> :TagbarToggle<CR>
 nmap <F9> :LanguageToolCheck<CR>
 let NERDTreeIgnore = ['\.pyc$']
 
-let g:tagbar_type_scala = {
-    \ 'ctagstype' : 'Scala',
-    \ 'kinds'     : [
-        \ 'p:packages:1',
-        \ 'V:values',
-        \ 'v:variables',
-        \ 'T:types',
-        \ 't:traits',
-        \ 'o:objects',
-        \ 'a:aclasses',
-        \ 'c:classes',
-        \ 'r:cclasses',
-        \ 'm:methods'
-  \ ]
-\ }
-
 
 augroup rainbow_lisp
   autocmd!
@@ -194,8 +178,6 @@ let g:tex_flavor = "latex"
 au FileType tex     set ai et     spell tw=80 
 au FileType latex   set ai et     spell tw=80 
 au FileType matlab  set ai et   nospell tw=780
-au FileType java    set ai et   nospell tw=780 cindent
-au FileType scala   set ai et   nospell tw=780 cindent
 au FileType python  set ai et   nospell tw=80
 autocmd FileType python nnoremap <leader>y :0,$!yapf --style facebook<Cr><C-o>
 au FileType perl    set    et   nospell tw=780 cindent
