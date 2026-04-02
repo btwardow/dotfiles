@@ -13,7 +13,6 @@ ZSH_THEME="dpoggi"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 alias t="tmuxifier "
 alias intellij="open -a 'IntelliJ IDEA CE' "
-alias ctags_scala="ctags -R . --exclude=target --exclude=vendor"
 #alias vim='vim --servername VIM'
 alias vim='vim --startuptime ~/.vim/vim_startuptime.log'
 alias vim-vanilla='vim -u NONE -N'
@@ -55,7 +54,7 @@ export UPDATE_ZSH_DAYS=13
 # Which plugins would you like to load? (plugins can be found in ~/.oh-my-zsh/plugins/*)
 # Custom plugins may be added to ~/.oh-my-zsh/custom/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
-plugins=(git osx brew sbt scala gradle jira jsontools mvn node npm tmux docker sublime)
+plugins=(git macos brew jira jsontools node npm tmux docker sublime)
 
 source $ZSH/oh-my-zsh.sh
 
@@ -89,10 +88,6 @@ bindkey '^R' history-incremental-search-backward
 
 export LC_ALL=en_US.UTF-8
 
-export JAVA_HOME=$(/usr/libexec/java_home)
-# fpath=(/usr/local/share/zsh-completions /usr/local/share/zsh/site-functions /usr/local/share/zsh/site-functions /Users/b.twardowski/.oh-my-zsh/plugins/sublime /Users/b.twardowski/.oh-my-zsh/plugins/docker /Users/b.twardowski/.oh-my-zsh/custom/plugins/zsh-syntax-highlighting /Users/b.twardowski/.oh-my-zsh/plugins/tmux /Users/b.twardowski/.oh-my-zsh/plugins/npm /Users/b.twardowski/.oh-my-zsh/plugins/node /Users/b.twardowski/.oh-my-zsh/plugins/mvn /Users/b.twardowski/.oh-my-zsh/plugins/jsontools /Users/b.twardowski/.oh-my-zsh/plugins/jira /Users/b.twardowski/.oh-my-zsh/plugins/gradle /Users/b.twardowski/.oh-my-zsh/plugins/scala /Users/b.twardowski/.oh-my-zsh/plugins/sbt /Users/b.twardowski/.oh-my-zsh/plugins/brew /Users/b.twardowski/.oh-my-zsh/plugins/osx /Users/b.twardowski/.oh-my-zsh/plugins/git /Users/b.twardowski/.oh-my-zsh/functions /Users/b.twardowski/.oh-my-zsh/completions /usr/local/share/zsh/site-functions /usr/local/Cellar/zsh/5.3.1/share/zsh/functions)
-
-export PATH="/usr/local/sbin:$PATH"
 
 # >>> conda initialize >>>
 # !! Contents within this block are managed by 'conda init' !!
@@ -108,5 +103,3 @@ else
 fi
 unset __conda_setup
 # <<< conda initialize <<<
-
-export LC_ALL=en_US.UTF-8
